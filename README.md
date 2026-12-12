@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Aravintth T, Creative Developer, based in Chennai" />
+</p>
 
-<!--
-**aravintth10/aravintth10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Portfolio](https://auroie.in) · [GitHub](https://github.com/aravintth10)
 
-Here are some ideas to get you started:
+## (01) About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Aravintth, a final-year B.Tech student in Artificial Intelligence and Data Science at Sri Venkateswara College of Engineering, currently an Associate Software Developer Intern at Mphasis.
+
+I enjoy software engineering, backend development and AI/ML.
+
+## (02) Stack
+
+`Python` `FastAPI` `Flask` `PostgreSQL` `SQL` `React` `TypeScript`
+
+## (03) Experience
+
+- **Associate Software Developer Intern**, Mphasis (current)
+- **Software Development Intern**, Universal Automation
+- **Student Data Scientist Intern**, Caterpillar
