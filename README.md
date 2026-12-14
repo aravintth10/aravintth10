@@ -30,4 +30,4 @@ I enjoy software engineering, backend development and AI/ML.
 
 ## (04) Activity
 
-![3D contribution graph](./profile-3d-contrib/profile-green-animate.svg)
+![Sunflower garden of my contributions](./assets/sunflower-garden.svg)
