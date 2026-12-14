@@ -8,19 +8,15 @@
 
 ## (01) About
 
-I'm Aravintth, a final-year B.Tech student in Artificial Intelligence and Data Science at Sri Venkateswara College of Engineering, currently an Associate Software Developer Intern at Mphasis.
+**Got an idea? I can sketch it, build it and ship it. You're looking at the right person.** 👋
 
-I enjoy software engineering, backend development and AI/ML.
+I am Aravintth. I draw, I build, I tinker, and I like taking something from a rough doodle to a thing that actually works. Code, design, a bit of AI, whatever the idea needs. Currently an Associate Software Developer Intern at Mphasis.
 
-## (02) Stack
+## (02) Badges
 
-**Languages** `Python` `TypeScript` `SQL` `T-SQL`
-
-**Backend** `FastAPI` `Flask` `Node.js` `Express`
-
-**Frontend** `React` `Next.js`
-
-**Databases** `PostgreSQL` `MongoDB`
+<!-- BADGES:START -->
+[View my badges on Credly](https://www.credly.com/users/aravintth-t.d1fd8898)
+<!-- BADGES:END -->
 
 ## (03) Experience
 
