@@ -6,7 +6,7 @@
 
 ## (01) About
 
-**Got an idea? I can sketch it, build it and ship it. You're looking at the right person.** 👋
+**Got an idea? can't sketch it, build it and ship it. You're looking at the right person.** 👋
 
 I am Aravintth. I draw, I build, I tinker, and I like taking something from a rough doodle to a thing that actually works. Code, design, a bit of AI, whatever the idea needs. Currently an Associate Software Developer Intern at Mphasis.
 
