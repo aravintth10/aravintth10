@@ -22,7 +22,13 @@ I am Aravintth. I draw, I build, I tinker, and I like taking something from a ro
 ## (02) Badges
 
 <!-- BADGES:START -->
-[View my badges on Credly](https://www.credly.com/users/aravintth-t.d1fd8898)
+<p>
+  <a href="https://www.credly.com/badges/88e2db13-55a5-4a4a-a3a9-2a1c117c2e4d"><img src="https://images.credly.com/images/99ea023d-3d8f-4b17-b527-7a084c021bd3/Front_20end_20Web_20Development.png" width="110" alt="Front-End Web Development" title="Front-End Web Development" /></a>
+  <a href="https://www.credly.com/badges/e293a993-9d00-4ca4-a267-daec13821ed1"><img src="https://images.credly.com/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob" width="110" alt="AWS Educate Introduction to Cloud 101 - Training Badge" title="AWS Educate Introduction to Cloud 101 - Training Badge" /></a>
+  <a href="https://www.credly.com/badges/d9d38733-02cf-48b6-8743-c17c6a0465b6"><img src="https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob" width="110" alt="AWS Educate Introduction to Generative AI - Training Badge" title="AWS Educate Introduction to Generative AI - Training Badge" /></a>
+  <a href="https://www.credly.com/badges/85049a50-c9bd-463c-b388-e637e5d78423"><img src="https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob" width="110" alt="AWS Educate Machine Learning Foundations - Training Badge" title="AWS Educate Machine Learning Foundations - Training Badge" /></a>
+  <a href="https://www.credly.com/badges/97be16d2-473d-4956-9177-3a453093f2cd"><img src="https://images.credly.com/images/08974f21-b24f-4a0e-be9d-4ae904907259/blob" width="110" alt="MongoDB Basics for Students" title="MongoDB Basics for Students" /></a>
+</p>
 <!-- BADGES:END -->
 
 ## (03) Experience
